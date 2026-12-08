@@ -4,8 +4,5 @@ My name is Lauren and I am currently completing a Masters of Marine Biology at J
 
 This GitHub profile documents my ongoing development of technical skills through university coursework, and practical projects.
 
-## Coursework & Projects
+When I am not in class I like to spend my time scuba diving, traveling and hanging out with friends and family. 
 
-- MB5370 – Module 1 Coding
-- R for Marine Science
-- BBD Metagenome
